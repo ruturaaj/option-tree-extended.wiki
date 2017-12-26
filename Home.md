@@ -14,7 +14,7 @@ First, although OptionTree supports both Theme as well as Plugin Mode, I'm more 
 
 **New Field Types**
 
-I'm aiming at adding more useful Field Types to this Extended version of OptionTree. I've already added 5 new field types which will surely prove useful to the developers. I'm inspired by Redux and wish to replicate the same control set in my version of OptionTree. OptionTree already pretty close, my additional control types has made it more feature-rich than its earlier versions.
+I'm aiming at adding more useful Field Types to this Extended version of OptionTree. I've already added 5 new field types which will surely prove useful to the developers. I'm inspired by Redux and wish to replicate the some of its controls in my version of OptionTree. OptionTree already pretty close, my additional control types has made it more feature-rich than its earlier versions.
 
 **More Customization Settings for Fields**
 
