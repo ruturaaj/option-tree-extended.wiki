@@ -26,7 +26,7 @@ This is another feature inspired by Redux. OptionTree already supports "conditio
 
 **Support and Regular Updates**
 
-Yes, I understand this is my part-time project. But I'm already 100% committed to this project. I don't want to make any upsell version out of it (like Redux). Once this Extended version reaches a level, the max what you will see here is a humble request for Donations, that's it. I'm committed to myself to keep this OptionTree (Extended) version as much regularly updated as possible.
+Although this is my part-time project, I'm committed to this project. I don't want to make any upsell version out of it (like Redux). Once this Extended version reaches a level, the max what you will see here is a humble request for Donations, that's it. I'm committed to myself to keep this OptionTree (Extended) version as much regularly updated as possible.
 
 **Suggestions and Comments are Welcome!**
 
