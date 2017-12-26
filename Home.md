@@ -13,16 +13,21 @@ For some of my themes, I used CMB for Metaboxes and Redux for Theme Options. But
 First, although OptionTree supports both Theme as well as Plugin Mode, I'm more interested to confine my test cases for Theme Mode only. It doesn't mean that the OptionTree (Extended) won't work in Plugin Mode; but I wish to provide complete support for the use of this framework in Theme Mode. There was a debate on this, but I think Developers can easily push the Updates for their Themes if they update the OptionTree (Extended) in sync with this repository. Not all updates are required for every theme, so I feel using this framework in Theme mode offers flexibility to the Developer to skip the update if not much of any use for his/her project.
 
 **New Field Types**
+
 I'm aiming at adding more useful Field Types to this Extended version of OptionTree. I've already added 5 new field types which will surely prove useful to the developers. I'm inspired by Redux and wish to replicate the same control set in my version of OptionTree. OptionTree already pretty close, my additional control types has made it more feature-rich than its earlier versions.
 
 **More Customization Settings for Fields**
+
 Current field types are good, but I'm willing to add more (optional) settings parameters to the fields. For example, the ON/OFF field of original OptionTree Framework is good as toggle switch, but you need to write a function over specific filters merely to change the text "on" and "off" which is shown on the toggle. I've added a new field type, bootstrap_toggle, which provides settings parameters in the Options array itself to set the captions for toggle and many more other design parameters, like color, width etc. I'm willing to add more settings to the fields, which will offer more flexibility to the Developers to write better Option Pages for their themes, plugins.
 
 **Control Validation**
+
 This is another feature inspired by Redux. OptionTree already supports "conditional display" of fields, but lacks in providing some basic validation rules for the fields. For example, a textbox added for Email Address should validate the entry for Email before the settings are saved. OptionTree (Extended) will offer these validation rules and settings for the developers to write fool-proof option pages.
 
 **Support and Regular Updates**
+
 Yes, I understand this is my part-time project. But I'm already 100% committed to this project. I don't want to make any upsell version out of it (like Redux). Once this Extended version reaches a level, the max what you will see here is a humble request for Donations, that's it. I'm committed to myself to keep this OptionTree (Extended) version as much regularly updated as possible.
 
 **Suggestions and Comments are Welcome!**
+
 Are you already OptionTree user? Your thoughts and suggestions are important to me. Please feel free to let me know where you want to see this Extended version excel on the basis of your experience with OptionTree (original) version.
