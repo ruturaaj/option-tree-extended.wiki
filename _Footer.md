@@ -1,2 +1,1 @@
-***
-© OptionTree (Extended) | Ruturaaj | [softwarechef@yahoo.com](mailto:softwarechef@yahoo.com)
+© Ruturaaj | OptionTree (Extended) | [softwarechef@yahoo.com](mailto:softwarechef@yahoo.com)
